@@ -1,0 +1,6 @@
+{
+  "name": "Smart Safety Monitoring PPE — 3D Interactive Patent Showcase",
+  "description": "Interactive 3D CAD WebGL presentation and telemetry HUD for Smart Safety Monitoring PPE (YOLOv8 Vision + Arduino Pin 3 Tactile Latch + Turnstile Interlock), Politeknik Gajah Tunggal 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-slate-canvas: #0B1117;
+  --color-hud-glass: #0F1720;
+  --color-emerald-active: #10B981;
+  --color-cyan-telemetry: #38BDF8;
+  --color-amber-hold: #F59E0B;
+  --color-alabaster-canvas: #F8FAFC;
+  --color-studio-white: #EEF2F6;
+  --color-deep-slate: #0F172A;
+  --color-emerald-verified: #059669;
+  --color-sky-telemetry: #0284C7;
+  --color-amber-hold-light: #D97706;
+  --color-crimson-relay: #DC2626;
+
+  --color-light-primary: #006948;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-secondary: #006398;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-tertiary: #8D4B00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BF0715;
+  --color-light-background: #F8FAFC;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #EEF2F6;
+  --color-light-surface-container: #ECEEF0;
+  --color-light-on-surface: #0F172A;
+  --color-light-on-surface-variant: #3D4A42;
+  --color-light-outline: #6D7A72;
+
+  --color-dark-primary: #4EDEA3;
+  --color-dark-on-primary: #003824;
+  --color-dark-secondary: #7BD0FF;
+  --color-dark-tertiary: #FFB95F;
+  --color-dark-surface: #0F1720;
+  --color-dark-surface-container-lowest: #090F15;
+  --color-dark-surface-container: #1A2027;
+  --color-dark-on-surface: #DDE3EC;
+  --color-dark-on-surface-variant: #BBCABF;
+  --color-dark-outline: #86948A;
+
+  --font-display: var(--font-plus-jakarta), sans-serif;
+  --font-headline: var(--font-plus-jakarta), sans-serif;
+  --font-body: var(--font-dm-sans), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.frosted-panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.dark .frosted-panel {
+  background: rgba(15, 23, 32, 0.92);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.frosted-emerald {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(5, 150, 105, 0.35);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.dark .frosted-emerald {
+  background: rgba(15, 23, 32, 0.92);
+  border: 1px solid rgba(16, 185, 129, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.hud-perspective-grid {
+  background-image:
+    linear-gradient(to right, rgba(2, 132, 199, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 132, 199, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.dark .hud-perspective-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hud-radial-glow {
+  background: radial-gradient(circle at 50% 48%, rgba(14, 165, 233, 0.12) 0%, rgba(16, 185, 129, 0.08) 34%, rgba(248, 250, 252, 0) 68%);
+}
+
+.dark .hud-radial-glow {
+  background: radial-gradient(circle at 50% 48%, rgba(16, 185, 129, 0.16) 0%, rgba(56, 189, 248, 0.09) 34%, rgba(11, 17, 23, 0) 68%);
+}

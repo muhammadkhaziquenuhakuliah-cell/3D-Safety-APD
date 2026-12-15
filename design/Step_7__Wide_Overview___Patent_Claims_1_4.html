@@ -1,0 +1,1108 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Safety Monitoring PPE — Presentasi Paten 3D Interaktif (2026)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7a49c876f39b78fc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'slate-canvas': '#0B1117',
+        'hud-glass': '#0F1720',
+        'emerald-active': '#10B981',
+        'cyan-telemetry': '#38BDF8',
+        'amber-hold': '#F59E0B',
+        'alabaster-canvas': '#F8FAFC',
+        'studio-white': '#EEF2F6',
+        'deep-slate': '#0F172A',
+        'emerald-verified': '#059669',
+        'sky-telemetry': '#0284C7',
+        'amber-hold-light': '#D97706',
+        'crimson-relay': '#DC2626',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00855D',
+        'light-on-primary-container': '#F5FFF7',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#5BB8FE',
+        'light-on-secondary-container': '#00476E',
+        'light-tertiary': '#8D4B00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B15F00',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EEF2F6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#D8E6DC',
+        'light-on-surface-variant': '#3D4A42',
+        'light-outline': '#6D7A72',
+        'light-outline-variant': '#BCCAC0',
+        'dark-primary': '#4EDEA3',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#10B981',
+        'dark-on-primary-container': '#00422B',
+        'dark-secondary': '#7BD0FF',
+        'dark-on-secondary': '#00354A',
+        'dark-secondary-container': '#00A6E0',
+        'dark-on-secondary-container': '#00374D',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#E29100',
+        'dark-on-tertiary-container': '#523200',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1117',
+        'dark-on-background': '#DDE3EC',
+        'dark-surface': '#0F1720',
+        'dark-surface-dim': '#0E141A',
+        'dark-surface-bright': '#343A41',
+        'dark-surface-container-lowest': '#090F15',
+        'dark-surface-container-low': '#161C22',
+        'dark-surface-container': '#1A2027',
+        'dark-surface-container-high': '#252B31',
+        'dark-surface-container-highest': '#2F353C',
+        'dark-on-surface': '#DDE3EC',
+        'dark-surface-variant': '#3C4A42',
+        'dark-on-surface-variant': '#BBCABF',
+        'dark-outline': '#86948A',
+        'dark-outline-variant': '#3C4A42',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '12px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'mono-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .frosted-panel {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(2, 132, 199, 0.25);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      backdrop-filter: blur(12px);
+    }
+    .frosted-emerald {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(5, 150, 105, 0.35);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="bg-alabaster-canvas text-deep-slate font-body antialiased overflow-hidden">
+  <div id="root" class="relative w-full min-h-screen bg-alabaster-canvas"></div>
+
+  <script data-stitch-original-script="8408f45ec068a92a===../../images/hero_3d_isometric_ppe_light.jpg|||6fc203e4180e37b8===../../images/camera_worker_ppe.jpg">
+    (function () {
+      var h = React.createElement;
+      var useState = React.useState;
+      var useEffect = React.useEffect;
+      var useRef = React.useRef;
+
+      var STEPS = [
+        {
+          id: 1,
+          badge: 'STEP 01 • OVERVIEW PATEN',
+          title: 'Smart Safety Monitoring PPE',
+          subtitle: 'Usulan Hak Paten • Politeknik Gajah Tunggal, 2026',
+          summary: 'Sistem gerbang akses keselamatan kerja cerdas yang menggabungkan visi komputer YOLOv8 dan sensor taktil pijakan sepatu berbasis Arduino Uno sebagai interlock perangkat keras.',
+          bullets: [
+            'Deteksi multi-modal: Helm & Rompi (Optik) + Sepatu Safety (Taktil)',
+            'Menutup celah spoofing kamera dengan verifikasi pijakan fisik Pin 3',
+            'Gerbang turnstile otomatis hanya terbuka saat seluruh APD terverifikasi'
+          ],
+          specs: [
+            { label: 'SUBJEK PATEN', value: 'Hybrid Vision + Tactile Interlock' },
+            { label: 'INSTITUSI', value: 'Teknik Elektronika • PGT 2026' }
+          ],
+          camPos: [7.2, 5.2, 8.2],
+          target: [0.4, 1.3, 0.0],
+          hotspotPos: [-2.2, 2.5, 0.4],
+          hotspotLabel: '1. Overview'
+        },
+        {
+          id: 2,
+          badge: 'STEP 02 • KLAIM 1 & 2 (VISI YOLOv8)',
+          title: 'Deteksi Optik Helm & Rompi',
+          subtitle: 'Holographic Bounding Box & Anti-Flicker',
+          summary: 'Modul kamera 800×600 menjalankan inferensi YOLOv8 secara real-time untuk mendeteksi Safety_Helmet (0.94) dan Vest (0.92) dengan filter anti-flicker.',
+          bullets: [
+            'Ambang kepercayaan deteksi: CONF >= 0.50 untuk akurasi tinggi',
+            'Toleransi kedipan frame: MISS_LIMIT = 5 frames (anti-flicker)',
+            'Jendela stabilisasi HOLD_SECONDS = 10s sebelum akses disetujui'
+          ],
+          specs: [
+            { label: 'DETEKSI HELM', value: 'Safety_Helmet: 0.94' },
+            { label: 'DETEKSI ROMPI', value: 'Vest: 0.92 • 5-Frame Smooth' }
+          ],
+          camPos: [2.4, 2.75, 3.2],
+          target: [0.0, 2.05, 0.3],
+          hotspotPos: [0.35, 2.45, 0.35],
+          hotspotLabel: '2. Visi YOLOv8'
+        },
+        {
+          id: 3,
+          badge: 'STEP 03 • KLAIM 3 (LATCHING SEPATU)',
+          title: 'Sensor Matras Pijakan Sepatu',
+          subtitle: 'Arduino Pin 3 • INPUT_PULLUP Active-LOW',
+          summary: 'Matras tekanan di lantai mendeteksi pijakan sepatu safety pekerja. Ketika tertekan, Pin 3 tertarik ke LOW dan mengunci status shoes_latched secara persisten.',
+          bullets: [
+            'Konfigurasi Pin 3: INPUT_PULLUP (normal HIGH, aktif LOW saat diinjak)',
+            'Stateful shoes_latched menjaga status sepatu tetap valid selama siklus',
+            'Mencegah gerbang terbuka jika pekerja tidak berdiri di zona verifikasi'
+          ],
+          specs: [
+            { label: 'PIN SENSOR', value: 'Arduino Pin 3 (INPUT_PULLUP)' },
+            { label: 'SINYAL AKTIF', value: 'RX: S_ON (LOW / Grounded)' }
+          ],
+          camPos: [2.8, 1.8, 3.4],
+          target: [0.0, 0.25, 0.35],
+          hotspotPos: [-0.85, 0.25, 1.15],
+          hotspotLabel: '3. Sensor Mat'
+        },
+        {
+          id: 4,
+          badge: 'STEP 04 • ARSITEKTUR SERIAL UART',
+          title: 'Jembatan Serial Arduino Uno',
+          subtitle: 'PySerial Bridge • COM3 • 9600 Baud',
+          summary: 'Unit pemrosesan visi berkomunikasi dua arah dengan mikrokontroler Arduino Uno melalui kabel USB serial menggunakan protokol karakter deterministik.',
+          bullets: [
+            'Koneksi UART stabil pada port COM3 dengan baud rate 9600 bps',
+            'TX dari Python ke Arduino: R (Red/Idle), G (Green/Open), N (Hold)',
+            'RX dari Arduino ke Python: S_ON saat sensor pijakan sepatu aktif'
+          ],
+          specs: [
+            { label: 'PROTOKOL', value: 'COM3 • 9600 Baud UART' },
+            { label: 'COMMAND SET', value: 'TX: R/G/N | RX: S_ON' }
+          ],
+          camPos: [3.2, 1.6, 2.8],
+          target: [1.85, 0.22, 1.15],
+          hotspotPos: [1.45, 0.52, 1.55],
+          hotspotLabel: '4. Arduino Uno'
+        },
+        {
+          id: 5,
+          badge: 'STEP 05 • AKTUASI PIN 8 & 9',
+          title: 'Modul Relay 2-Channel Active-LOW',
+          subtitle: 'Hardware Interlock Aktuator Gerbang',
+          summary: 'Modul relay 2-channel mengisolasi sinyal logika 5V Arduino dari beban aktuator gerbang turnstile dan lampu indikator status.',
+          bullets: [
+            'Pin 8 (Channel 1): Relay Hijau AKTIF (LED Hijau menyala, gerbang buka)',
+            'Pin 9 (Channel 2): Relay Merah NON-AKTIF saat akses diberikan',
+            'Logika Active-LOW memastikan kondisi fail-safe saat daya terputus'
+          ],
+          specs: [
+            { label: 'PIN 8 (CH1)', value: 'Green Relay ON (Active-LOW)' },
+            { label: 'PIN 9 (CH2)', value: 'Red Indicator OFF' }
+          ],
+          camPos: [3.8, 1.45, 2.1],
+          target: [2.65, 0.24, 0.65],
+          hotspotPos: [2.95, 0.52, 0.35],
+          hotspotLabel: '5. Relay 2-CH'
+        },
+        {
+          id: 6,
+          badge: 'STEP 06 • KLAIM 4 (SIKLUS AKSES 13s)',
+          title: 'Gerbang Turnstile & Bukti Audit',
+          subtitle: 'State Machine 4-Tahap & Snapshot Otomatis',
+          summary: 'Setelah verifikasi lengkap, penghalang kaca turnstile terbuka selama 13 detik, menyimpan bukti foto otomatis, dan memutar audio panduan.',
+          bullets: [
+            'Mesin status deterministik: IDLE -> HOLD (10s) -> CAPTURED -> GREEN (13s)',
+            'Menyimpan frame bukti otomatis ke captures/APD_2026_12_15_1740.jpg',
+            'Memutar feedback suara apd_sudah_lengkap.mp3 [2x] lalu auto-reset ke IDLE'
+          ],
+          specs: [
+            { label: 'DURASI BUKA', value: 'GREEN (13s) Auto-Reset' },
+            { label: 'BUKTI AUDIT', value: 'captures/APD_2026_12_15_1740.jpg' }
+          ],
+          showSnapshot: true,
+          camPos: [-3.4, 2.4, 3.6],
+          target: [-0.9, 1.25, -0.8],
+          hotspotPos: [-1.55, 1.55, -1.15],
+          hotspotLabel: '6. Turnstile'
+        },
+        {
+          id: 7,
+          badge: 'STEP 07 • RINGKASAN KLAIM PATEN',
+          title: '4 Pokok Klaim Paten Utama',
+          subtitle: 'Smart Safety Monitoring PPE • Politeknik Gajah Tunggal',
+          summary: 'Keseluruhan sistem membentuk arsitektur proteksi APD yang andal, anti-spoofing, dan siap diimplementasikan pada gerbang masuk area industri.',
+          claims: [
+            'Klaim 1: Sistem Interlock Hybrid Visi Komputer (YOLOv8) + Sensor Taktil',
+            'Klaim 2: Algoritma Anti-Flicker 5-Frame & Verifikasi Tahan 10 Detik',
+            'Klaim 3: Penguncian Status Sepatu (Pin 3 INPUT_PULLUP) Persisten',
+            'Klaim 4: Siklus Akses Turnstile 13s dengan Audit Foto & Auto-Reset'
+          ],
+          specs: [
+            { label: 'STATUS USULAN', value: 'PATENT NOVELTY VERIFIED' },
+            { label: 'TEKNOLOGI', value: 'YOLOv8 • Arduino • PySerial' }
+          ],
+          camPos: [7.6, 5.4, 8.6],
+          target: [0.3, 1.25, 0.0],
+          hotspotPos: [1.1, 2.75, -1.4],
+          hotspotLabel: '7. Ringkasan'
+        }
+      ];
+
+      var INITIAL_STEP = 6;
+
+      function App() {
+        var stepState = useState(INITIAL_STEP);
+        var currentStep = stepState[0];
+        var setCurrentStep = stepState[1];
+
+        var orbitState = useState(false);
+        var freeOrbit = orbitState[0];
+        var setFreeOrbit = orbitState[1];
+
+        var webglState = useState(true);
+        var webglOk = webglState[0];
+        var setWebglOk = webglState[1];
+
+        var hotspotsState = useState([]);
+        var projectedHotspots = hotspotsState[0];
+        var setProjectedHotspots = hotspotsState[1];
+
+        var mountRef = useRef(null);
+        var stepRef = useRef(INITIAL_STEP);
+        var orbitRef = useRef(false);
+
+        useEffect(function () {
+          stepRef.current = currentStep;
+        }, [currentStep]);
+
+        useEffect(function () {
+          orbitRef.current = freeOrbit;
+        }, [freeOrbit]);
+
+        // Keyboard Left / Right navigation
+        useEffect(function () {
+          function onKeyDown(e) {
+            if (e.key === 'ArrowRight') {
+              setCurrentStep(function (s) { return Math.min(STEPS.length - 1, s + 1); });
+            } else if (e.key === 'ArrowLeft') {
+              setCurrentStep(function (s) { return Math.max(0, s - 1); });
+            }
+          }
+          window.addEventListener('keydown', onKeyDown);
+          return function () { window.removeEventListener('keydown', onKeyDown); };
+        }, []);
+
+        // Three.js Scene Setup
+        useEffect(function () {
+          var container = mountRef.current;
+          if (!container || typeof THREE === 'undefined') {
+            setWebglOk(false);
+            return;
+          }
+
+          var renderer;
+          try {
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+          } catch (err) {
+            setWebglOk(false);
+            return;
+          }
+
+          var width = container.clientWidth || window.innerWidth;
+          var height = container.clientHeight || window.innerHeight;
+          renderer.setSize(width, height);
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          renderer.shadowMap.enabled = true;
+          renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+          container.appendChild(renderer.domElement);
+
+          var scene = new THREE.Scene();
+          scene.background = new THREE.Color(0xF8FAFC);
+          scene.fog = new THREE.Fog(0xF8FAFC, 18, 36);
+
+          var camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 100);
+          camera.position.set(STEPS[INITIAL_STEP].camPos[0], STEPS[INITIAL_STEP].camPos[1], STEPS[INITIAL_STEP].camPos[2]);
+
+          var controls = new THREE.OrbitControls(camera, renderer.domElement);
+          controls.enableDamping = true;
+          controls.dampingFactor = 0.08;
+          controls.target.set(STEPS[INITIAL_STEP].target[0], STEPS[INITIAL_STEP].target[1], STEPS[INITIAL_STEP].target[2]);
+          controls.enabled = false;
+
+          renderer.toneMapping = THREE.ACESFilmicToneMapping;
+          renderer.toneMappingExposure = 1.05;
+          renderer.outputEncoding = THREE.sRGBEncoding;
+
+          // Studio Global Illumination & Soft Shadows
+          var hemiLight = new THREE.HemisphereLight(0xFFFFFF, 0xCBD5E1, 0.95);
+          scene.add(hemiLight);
+
+          var dirLight = new THREE.DirectionalLight(0xFFFFFF, 1.05);
+          dirLight.position.set(7, 14, 9);
+          dirLight.castShadow = true;
+          dirLight.shadow.mapSize.width = 2048;
+          dirLight.shadow.mapSize.height = 2048;
+          dirLight.shadow.bias = -0.0005;
+          scene.add(dirLight);
+
+          var rimLight = new THREE.DirectionalLight(0xBAE6FD, 0.55);
+          rimLight.position.set(-7, 6, -5);
+          scene.add(rimLight);
+
+          var matSpotGlow = new THREE.PointLight(0x10B981, 0.6, 5);
+          matSpotGlow.position.set(0, 0.6, 0.35);
+          scene.add(matSpotGlow);
+
+          // Floor & Architectural Grid
+          var floorGeo = new THREE.PlaneGeometry(44, 44);
+          var floorMat = new THREE.MeshStandardMaterial({ color: 0xF1F5F9, roughness: 0.92, metalness: 0.02 });
+          var floor = new THREE.Mesh(floorGeo, floorMat);
+          floor.rotation.x = -Math.PI / 2;
+          floor.receiveShadow = true;
+          scene.add(floor);
+
+          var grid = new THREE.GridHelper(26, 26, 0x94A3B8, 0xE2E8F0);
+          grid.position.y = 0.008;
+          scene.add(grid);
+
+          // Helper: Rounded Rectangle Shape for ExtrudeGeometry
+          function createRoundedRectShape(w, h, r) {
+            var s = new THREE.Shape();
+            var x = -w / 2, y = -h / 2;
+            s.moveTo(x + r, y);
+            s.lineTo(x + w - r, y);
+            s.quadraticCurveTo(x + w, y, x + w, y + r);
+            s.lineTo(x + w, y + h - r);
+            s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+            s.lineTo(x + r, y + h);
+            s.quadraticCurveTo(x, y + h, x, y + h - r);
+            s.lineTo(x, y + r);
+            s.quadraticCurveTo(x, y, x + r, y);
+            return s;
+          }
+
+          // 1. Pressure-Sensor Floor Mat (Pin 3) with Beveled Frame & Contact Shadow
+          var matGroup = new THREE.Group();
+          var matShape = createRoundedRectShape(1.74, 2.14, 0.12);
+          var matGeo = new THREE.ExtrudeGeometry(matShape, { depth: 0.04, bevelEnabled: true, bevelThickness: 0.015, bevelSize: 0.015, bevelSegments: 3 });
+          matGeo.rotateX(Math.PI / 2);
+          var matBase = new THREE.Mesh(matGeo, new THREE.MeshStandardMaterial({ color: 0x1E293B, roughness: 0.55, metalness: 0.2 }));
+          matBase.position.set(0, 0.06, 0.35);
+          matBase.receiveShadow = true;
+          matBase.castShadow = true;
+          matGroup.add(matBase);
+
+          var matGlowMat = new THREE.MeshStandardMaterial({ color: 0x10B981, emissive: 0x059669, emissiveIntensity: 0.95, roughness: 0.3 });
+          var matBorderShape = createRoundedRectShape(1.82, 2.22, 0.14);
+          var matBorderGeo = new THREE.ExtrudeGeometry(matBorderShape, { depth: 0.02, bevelEnabled: false });
+          matBorderGeo.rotateX(Math.PI / 2);
+          var matBorder = new THREE.Mesh(matBorderGeo, matGlowMat);
+          matBorder.position.set(0, 0.03, 0.35);
+          matGroup.add(matBorder);
+
+          // Subtle tread ribs on sensor mat
+          var ribMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.7 });
+          for (var rz = -0.7; rz <= 0.7; rz += 0.28) {
+            var rib = new THREE.Mesh(new THREE.BoxGeometry(1.32, 0.008, 0.06), ribMat);
+            rib.position.set(0, 0.075, 0.35 + rz);
+            rib.receiveShadow = true;
+            matGroup.add(rib);
+          }
+          scene.add(matGroup);
+
+          // 2. High-Detail Anatomical Human Worker + Holographic Cyan Scan Wireframe
+          var worker = new THREE.Group();
+          worker.position.set(0, 0.075, 0.35);
+
+          var soleMat = new THREE.MeshStandardMaterial({ color: 0x0F172A, roughness: 0.85 });
+          var bootUpperMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.55, metalness: 0.15 });
+          var navyPantMat = new THREE.MeshStandardMaterial({ color: 0x1E293B, roughness: 0.78 });
+          var vestYellowMat = new THREE.MeshStandardMaterial({ color: 0xFACC15, emissive: 0xCA8A04, emissiveIntensity: 0.18, roughness: 0.45 });
+          var silverStripeMat = new THREE.MeshStandardMaterial({ color: 0xF1F5F9, metalness: 0.88, roughness: 0.18, emissive: 0x94A3B8, emissiveIntensity: 0.15 });
+          var skinMat = new THREE.MeshStandardMaterial({ color: 0xECC098, roughness: 0.55 });
+          var helmetYellowMat = new THREE.MeshStandardMaterial({ color: 0xFBBF24, roughness: 0.22, metalness: 0.12 });
+
+          // Contact shadow under boots
+          var contactShadow = new THREE.Mesh(
+            new THREE.CircleGeometry(0.45, 24),
+            new THREE.MeshBasicMaterial({ color: 0x0F172A, transparent: true, opacity: 0.22 })
+          );
+          contactShadow.rotation.x = -Math.PI / 2;
+          contactShadow.position.y = 0.004;
+          worker.add(contactShadow);
+
+          [-0.17, 0.17].forEach(function (xPos) {
+            // Rugged safety boot
+            var sole = new THREE.Mesh(new THREE.BoxGeometry(0.19, 0.04, 0.31), soleMat);
+            sole.position.set(xPos, 0.02, 0.04);
+            sole.castShadow = true;
+            worker.add(sole);
+
+            var bootBody = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.095, 0.12, 16), bootUpperMat);
+            bootBody.position.set(xPos, 0.10, 0.01);
+            bootBody.castShadow = true;
+            worker.add(bootBody);
+
+            var toeCap = new THREE.Mesh(new THREE.SphereGeometry(0.088, 16, 12), bootUpperMat);
+            toeCap.scale.set(1, 0.65, 1.35);
+            toeCap.position.set(xPos, 0.075, 0.10);
+            toeCap.castShadow = true;
+            worker.add(toeCap);
+
+            // Anatomical leg (calf + knee + thigh)
+            var calf = new THREE.Mesh(new THREE.CylinderGeometry(0.092, 0.078, 0.42, 18), navyPantMat);
+            calf.position.set(xPos, 0.36, 0);
+            calf.castShadow = true;
+            worker.add(calf);
+
+            var knee = new THREE.Mesh(new THREE.SphereGeometry(0.093, 14, 14), navyPantMat);
+            knee.position.set(xPos, 0.57, 0.01);
+            worker.add(knee);
+
+            var thigh = new THREE.Mesh(new THREE.CylinderGeometry(0.112, 0.094, 0.40, 18), navyPantMat);
+            thigh.position.set(xPos, 0.77, 0);
+            thigh.castShadow = true;
+            worker.add(thigh);
+          });
+
+          // Pelvis & Belt
+          var pelvis = new THREE.Mesh(new THREE.CylinderGeometry(0.23, 0.21, 0.18, 20), navyPantMat);
+          pelvis.scale.set(1.1, 1, 0.72);
+          pelvis.position.set(0, 0.99, 0);
+          pelvis.castShadow = true;
+          worker.add(pelvis);
+
+          // Contoured High-Vis Safety Vest Torso
+          var torso = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.23, 0.64, 24), vestYellowMat);
+          torso.scale.set(1.08, 1, 0.66);
+          torso.position.set(0, 1.38, 0);
+          torso.castShadow = true;
+          worker.add(torso);
+
+          // Silver Reflective Stripes on Vest (Horizontal + Vertical)
+          [1.22, 1.44].forEach(function (yPos) {
+            var stripe = new THREE.Mesh(new THREE.CylinderGeometry(0.275, 0.275, 0.055, 24), silverStripeMat);
+            stripe.scale.set(1.09, 1, 0.675);
+            stripe.position.set(0, yPos, 0);
+            worker.add(stripe);
+          });
+          [-0.12, 0.12].forEach(function (xPos) {
+            var vStripe = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.44, 0.36), silverStripeMat);
+            vStripe.position.set(xPos, 1.48, 0);
+            worker.add(vStripe);
+          });
+
+          // Shoulders, Articulated Arms & Hands
+          [-0.33, 0.33].forEach(function (xPos, idx) {
+            var shoulder = new THREE.Mesh(new THREE.SphereGeometry(0.095, 16, 16), navyPantMat);
+            shoulder.position.set(xPos, 1.63, 0);
+            shoulder.castShadow = true;
+            worker.add(shoulder);
+
+            var upperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.082, 0.072, 0.32, 16), navyPantMat);
+            upperArm.position.set(xPos + (idx === 0 ? -0.02 : 0.02), 1.45, 0);
+            upperArm.rotation.z = idx === 0 ? 0.08 : -0.08;
+            upperArm.castShadow = true;
+            worker.add(upperArm);
+
+            var forearm = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.058, 0.30, 16), navyPantMat);
+            forearm.position.set(xPos + (idx === 0 ? -0.03 : 0.03), 1.16, 0.04);
+            forearm.rotation.x = -0.18;
+            forearm.castShadow = true;
+            worker.add(forearm);
+
+            var hand = new THREE.Mesh(new THREE.SphereGeometry(0.058, 14, 14), skinMat);
+            hand.scale.set(0.85, 1.2, 0.7);
+            hand.position.set(xPos + (idx === 0 ? -0.03 : 0.03), 0.99, 0.07);
+            worker.add(hand);
+          });
+
+          // Neck & Head
+          var neck = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.085, 0.12, 16), skinMat);
+          neck.position.set(0, 1.74, 0);
+          worker.add(neck);
+
+          var head = new THREE.Mesh(new THREE.SphereGeometry(0.165, 24, 24), skinMat);
+          head.scale.set(0.92, 1.08, 0.98);
+          head.position.set(0, 1.90, 0);
+          head.castShadow = true;
+          worker.add(head);
+
+          // Realistic Industrial Hard Hat (Dome + Central Ridge Crest + Front Brim + Suspension Band)
+          var helmetGroup = new THREE.Group();
+          helmetGroup.position.set(0, 1.94, 0);
+
+          var helmetDome = new THREE.Mesh(
+            new THREE.SphereGeometry(0.195, 24, 18, 0, Math.PI * 2, 0, Math.PI * 0.56),
+            helmetYellowMat
+          );
+          helmetDome.scale.set(0.96, 1.05, 1.05);
+          helmetDome.castShadow = true;
+          helmetGroup.add(helmetDome);
+
+          var helmetCrest = new THREE.Mesh(new THREE.BoxGeometry(0.055, 0.045, 0.32), helmetYellowMat);
+          helmetCrest.position.set(0, 0.18, 0);
+          helmetGroup.add(helmetCrest);
+
+          var helmetBrim = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.21, 0.22, 0.018, 24, 1, false, -Math.PI * 0.38, Math.PI * 0.76),
+            helmetYellowMat
+          );
+          helmetBrim.position.set(0, 0.01, 0.05);
+          helmetBrim.rotation.x = 0.08;
+          helmetGroup.add(helmetBrim);
+
+          var suspensionBand = new THREE.Mesh(new THREE.TorusGeometry(0.185, 0.012, 8, 24), soleMat);
+          suspensionBand.rotation.x = Math.PI / 2;
+          suspensionBand.position.y = 0.005;
+          helmetGroup.add(suspensionBand);
+
+          worker.add(helmetGroup);
+
+          // Translucent Cyan Holographic Scan Wireframe around Helmet & Vest
+          var holoCyanMat = new THREE.MeshBasicMaterial({ color: 0x0284C7, wireframe: true, transparent: true, opacity: 0.55 });
+          var helmetBox = new THREE.Mesh(new THREE.BoxGeometry(0.50, 0.42, 0.52), holoCyanMat);
+          helmetBox.position.set(0, 2.02, 0.02);
+          worker.add(helmetBox);
+
+          var vestBox = new THREE.Mesh(new THREE.BoxGeometry(0.70, 0.74, 0.44), holoCyanMat);
+          vestBox.position.set(0, 1.38, 0);
+          worker.add(vestBox);
+
+          scene.add(worker);
+
+          // 3. Sleek Brushed Stainless-Steel Turnstile Gate + Edge-Lit Tempered Glass Wings
+          var gate = new THREE.Group();
+          gate.position.set(-0.9, 0, -1.15);
+
+          var stainlessMat = new THREE.MeshStandardMaterial({ color: 0xCBD5E1, metalness: 0.78, roughness: 0.24 });
+          var darkBezelMat = new THREE.MeshStandardMaterial({ color: 0x0F172A, roughness: 0.4, metalness: 0.3 });
+          var ledStripMat = new THREE.MeshStandardMaterial({ color: 0x10B981, emissive: 0x10B981, emissiveIntensity: 1.2 });
+
+          var pillarShape = createRoundedRectShape(0.26, 1.48, 0.08);
+          var pillarGeo = new THREE.ExtrudeGeometry(pillarShape, { depth: 1.14, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.03, bevelSegments: 4 });
+          pillarGeo.rotateX(-Math.PI / 2);
+
+          [-0.95, 0.95].forEach(function (xPos) {
+            var pillar = new THREE.Mesh(pillarGeo, stainlessMat);
+            pillar.position.set(xPos, 0.03, 0);
+            pillar.castShadow = true;
+            pillar.receiveShadow = true;
+            gate.add(pillar);
+
+            // Top LED Status Strip
+            var ledStrip = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.025, 1.28), ledStripMat);
+            ledStrip.position.set(xPos, 1.205, 0);
+            gate.add(ledStrip);
+
+            // RFID / Optical Scanner Bezel
+            var scanner = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.03, 0.24), darkBezelMat);
+            scanner.position.set(xPos, 1.20, 0.52);
+            gate.add(scanner);
+          });
+
+          var glassMat = new THREE.MeshPhysicalMaterial({
+            color: 0x34D399,
+            transparent: true,
+            opacity: 0.42,
+            roughness: 0.05,
+            metalness: 0.1
+          });
+          var edgeLightMat = new THREE.MeshStandardMaterial({ color: 0x10B981, emissive: 0x10B981, emissiveIntensity: 1.4 });
+
+          function createWingPivot(xPivot, xOffset) {
+            var pivot = new THREE.Group();
+            pivot.position.set(xPivot, 0.68, 0);
+            var glass = new THREE.Mesh(new THREE.BoxGeometry(0.74, 0.78, 0.032), glassMat);
+            glass.position.set(xOffset, 0, 0);
+            pivot.add(glass);
+
+            var topEdge = new THREE.Mesh(new THREE.BoxGeometry(0.74, 0.02, 0.042), edgeLightMat);
+            topEdge.position.set(xOffset, 0.39, 0);
+            pivot.add(topEdge);
+
+            var botEdge = new THREE.Mesh(new THREE.BoxGeometry(0.74, 0.02, 0.042), edgeLightMat);
+            botEdge.position.set(xOffset, -0.39, 0);
+            pivot.add(botEdge);
+            return pivot;
+          }
+
+          var leftWingPivot = createWingPivot(-0.80, 0.38);
+          var rightWingPivot = createWingPivot(0.80, -0.38);
+          gate.add(leftWingPivot);
+          gate.add(rightWingPivot);
+          if (INITIAL_STEP === 5 || INITIAL_STEP === 6) {
+            leftWingPivot.rotation.y = 1.25;
+            rightWingPivot.rotation.y = -1.25;
+          }
+          scene.add(gate);
+
+          // 4. High-Precision 3D Arduino Uno PCB + Metallic USB-B + DC Jack + ATmega328P + Headers
+          var arduino = new THREE.Group();
+          arduino.position.set(1.85, 0.04, 1.15);
+
+          var pcbShape = createRoundedRectShape(0.98, 0.70, 0.03);
+          var pcbGeo = new THREE.ExtrudeGeometry(pcbShape, { depth: 0.035, bevelEnabled: true, bevelThickness: 0.006, bevelSize: 0.006, bevelSegments: 2 });
+          pcbGeo.rotateX(Math.PI / 2);
+          var pcb = new THREE.Mesh(pcbGeo, new THREE.MeshStandardMaterial({ color: 0x00878F, roughness: 0.35, metalness: 0.15 }));
+          pcb.position.y = 0.04;
+          pcb.castShadow = true;
+          arduino.add(pcb);
+
+          // Metallic USB-B Port
+          var usbPort = new THREE.Mesh(
+            new THREE.BoxGeometry(0.20, 0.14, 0.17),
+            new THREE.MeshStandardMaterial({ color: 0xCBD5E1, metalness: 0.88, roughness: 0.2 })
+          );
+          usbPort.position.set(-0.42, 0.11, -0.14);
+          usbPort.castShadow = true;
+          arduino.add(usbPort);
+
+          // Black Cylindrical DC Power Jack
+          var dcJack = new THREE.Mesh(new THREE.BoxGeometry(0.19, 0.13, 0.14), darkBezelMat);
+          dcJack.position.set(-0.42, 0.105, 0.18);
+          dcJack.castShadow = true;
+          arduino.add(dcJack);
+
+          // ATmega328P DIP-28 Microcontroller Chip + Metallic Legs
+          var atmega = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.045, 0.11), darkBezelMat);
+          atmega.position.set(0.10, 0.068, 0.05);
+          arduino.add(atmega);
+
+          var pinSilverMat = new THREE.MeshStandardMaterial({ color: 0xE2E8F0, metalness: 0.9, roughness: 0.15 });
+          for (var px = -0.18; px <= 0.18; px += 0.03) {
+            var leg1 = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.025, 0.02), pinSilverMat);
+            leg1.position.set(0.10 + px, 0.055, 0.115);
+            arduino.add(leg1);
+            var leg2 = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.025, 0.02), pinSilverMat);
+            leg2.position.set(0.10 + px, 0.055, -0.015);
+            arduino.add(leg2);
+          }
+
+          // 16MHz Crystal Oscillator + Reset Button + ON Green LED
+          var crystal = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.03, 0.045), pinSilverMat);
+          crystal.position.set(-0.14, 0.06, -0.02);
+          arduino.add(crystal);
+
+          var resetBtn = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.03, 12), new THREE.MeshStandardMaterial({ color: 0xF8FAFC }));
+          resetBtn.position.set(-0.36, 0.065, -0.27);
+          arduino.add(resetBtn);
+
+          // Black Female Pin Headers (Digital & Analog)
+          var headerDigital = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.08, 0.045), darkBezelMat);
+          headerDigital.position.set(0.12, 0.08, -0.29);
+          arduino.add(headerDigital);
+
+          var headerAnalog = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.08, 0.045), darkBezelMat);
+          headerAnalog.position.set(0.16, 0.08, 0.29);
+          arduino.add(headerAnalog);
+
+          // USB Serial Cable
+          var usbCurve = new THREE.CatmullRomCurve3([
+            new THREE.Vector3(-0.52, 0.10, -0.14),
+            new THREE.Vector3(-0.85, 0.08, -0.12),
+            new THREE.Vector3(-1.25, 0.04, 0.02)
+          ]);
+          var usbCable = new THREE.Mesh(
+            new THREE.TubeGeometry(usbCurve, 20, 0.026, 10, false),
+            new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.6 })
+          );
+          usbCable.castShadow = true;
+          arduino.add(usbCable);
+
+          scene.add(arduino);
+
+          // 5. Detailed 2-Channel Blue Relay Module + Curved Multi-Colored Jumper Wires
+          var relayGroup = new THREE.Group();
+          relayGroup.position.set(2.65, 0.04, 0.65);
+
+          var relayShape = createRoundedRectShape(0.76, 0.58, 0.03);
+          var relayGeo = new THREE.ExtrudeGeometry(relayShape, { depth: 0.03, bevelEnabled: true, bevelThickness: 0.005, bevelSize: 0.005, bevelSegments: 2 });
+          relayGeo.rotateX(Math.PI / 2);
+          var relayBoard = new THREE.Mesh(relayGeo, new THREE.MeshStandardMaterial({ color: 0x1E293B, roughness: 0.45 }));
+          relayBoard.position.y = 0.035;
+          relayBoard.castShadow = true;
+          relayGroup.add(relayBoard);
+
+          var relayCubeMat = new THREE.MeshStandardMaterial({ color: 0x0284C7, roughness: 0.3, metalness: 0.1 });
+          var terminalGreenMat = new THREE.MeshStandardMaterial({ color: 0x15803D, roughness: 0.5 });
+
+          [-0.15, 0.15].forEach(function (zPos) {
+            var cube = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.22, 0.21), relayCubeMat);
+            cube.position.set(-0.08, 0.145, zPos);
+            cube.castShadow = true;
+            relayGroup.add(cube);
+
+            // Green 3-pin screw terminal block
+            var term = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.12, 0.22), terminalGreenMat);
+            term.position.set(-0.30, 0.095, zPos);
+            relayGroup.add(term);
+
+            // Optocoupler IC
+            var opto = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.04, 0.06), darkBezelMat);
+            opto.position.set(0.14, 0.055, zPos);
+            relayGroup.add(opto);
+          });
+
+          // Glowing Glass-Dome LEDs (Pin 8 Green ON, Pin 9 Red OFF)
+          var greenLed = new THREE.Mesh(
+            new THREE.SphereGeometry(0.042, 16, 16),
+            new THREE.MeshStandardMaterial({ color: 0x10B981, emissive: 0x10B981, emissiveIntensity: 2.0, roughness: 0.1 })
+          );
+          greenLed.position.set(0.25, 0.06, -0.14);
+          relayGroup.add(greenLed);
+
+          var redLed = new THREE.Mesh(
+            new THREE.SphereGeometry(0.042, 16, 16),
+            new THREE.MeshStandardMaterial({ color: 0x991B1B, emissive: 0xDC2626, emissiveIntensity: 0.15, roughness: 0.2 })
+          );
+          redLed.position.set(0.25, 0.06, 0.14);
+          relayGroup.add(redLed);
+
+          scene.add(relayGroup);
+
+          // Curved Multi-Colored Jumper Wires (Arduino Pin 8/9/5V/GND -> Relay Module)
+          var wireSpecs = [
+            { color: 0x10B981, p1: [1.95, 0.12, 0.86], p2: [2.42, 0.26, 0.72], p3: [2.94, 0.09, 0.56] },
+            { color: 0xEF4444, p1: [2.01, 0.12, 0.86], p2: [2.48, 0.28, 0.76], p3: [2.94, 0.09, 0.62] },
+            { color: 0xF59E0B, p1: [2.07, 0.12, 0.86], p2: [2.52, 0.24, 0.80], p3: [2.94, 0.09, 0.68] },
+            { color: 0x0F172A, p1: [2.13, 0.12, 0.86], p2: [2.56, 0.22, 0.84], p3: [2.94, 0.09, 0.74] }
+          ];
+          wireSpecs.forEach(function (ws) {
+            var curve = new THREE.CatmullRomCurve3([
+              new THREE.Vector3(ws.p1[0], ws.p1[1], ws.p1[2]),
+              new THREE.Vector3(ws.p2[0], ws.p2[1], ws.p2[2]),
+              new THREE.Vector3(ws.p3[0], ws.p3[1], ws.p3[2])
+            ]);
+            var wireMesh = new THREE.Mesh(
+              new THREE.TubeGeometry(curve, 18, 0.014, 8, false),
+              new THREE.MeshStandardMaterial({ color: ws.color, roughness: 0.45 })
+            );
+            wireMesh.castShadow = true;
+            scene.add(wireMesh);
+          });
+
+          // Resize Handler
+          function onResize() {
+            if (!container) return;
+            var w = container.clientWidth || window.innerWidth;
+            var h2 = container.clientHeight || window.innerHeight;
+            camera.aspect = w / h2;
+            camera.updateProjectionMatrix();
+            renderer.setSize(w, h2);
+          }
+          window.addEventListener('resize', onResize);
+
+          // Animation Loop
+          var animId = 0;
+          var desiredCam = new THREE.Vector3();
+          var desiredTarget = new THREE.Vector3();
+          var frameCount = 0;
+
+          function animate() {
+            animId = requestAnimationFrame(animate);
+            frameCount++;
+
+            var stepObj = STEPS[stepRef.current];
+            if (!orbitRef.current) {
+              desiredCam.set(stepObj.camPos[0], stepObj.camPos[1], stepObj.camPos[2]);
+              desiredTarget.set(stepObj.target[0], stepObj.target[1], stepObj.target[2]);
+              camera.position.lerp(desiredCam, 0.06);
+              controls.target.lerp(desiredTarget, 0.06);
+              controls.enabled = false;
+            } else {
+              controls.enabled = true;
+            }
+            controls.update();
+
+            // Holographic bounding boxes visibility in Steps 2 & 7
+            var showBbox = (stepObj.id === 2 || stepObj.id === 7);
+            helmetBox.visible = showBbox;
+            vestBox.visible = showBbox;
+
+            // Animate turnstile wings open on Steps 6 & 7
+            var targetWingAngle = (stepObj.id === 6 || stepObj.id === 7) ? 1.25 : 0.0;
+            leftWingPivot.rotation.y += (targetWingAngle - leftWingPivot.rotation.y) * 0.08;
+            rightWingPivot.rotation.y += (-targetWingAngle - rightWingPivot.rotation.y) * 0.08;
+
+            // Update 2D projected hotspots every 2 frames
+            if (frameCount % 2 === 0 && container) {
+              var cw = container.clientWidth || window.innerWidth;
+              var ch = container.clientHeight || window.innerHeight;
+              var nextHotspots = STEPS.map(function (st, idx) {
+                var v = new THREE.Vector3(st.hotspotPos[0], st.hotspotPos[1], st.hotspotPos[2]);
+                v.project(camera);
+                return {
+                  id: st.id,
+                  idx: idx,
+                  label: st.hotspotLabel,
+                  x: (v.x * 0.5 + 0.5) * cw,
+                  y: (-v.y * 0.5 + 0.5) * ch,
+                  visible: v.z < 1
+                };
+              });
+              setProjectedHotspots(nextHotspots);
+            }
+
+            renderer.render(scene, camera);
+          }
+          animate();
+
+          return function () {
+            cancelAnimationFrame(animId);
+            window.removeEventListener('resize', onResize);
+            controls.dispose();
+            renderer.dispose();
+            if (renderer.domElement && renderer.domElement.parentNode) {
+              renderer.domElement.parentNode.removeChild(renderer.domElement);
+            }
+          };
+        }, []);
+
+        var active = STEPS[currentStep];
+
+        return h('div', { className: 'relative w-full min-h-screen bg-alabaster-canvas flex flex-col justify-between overflow-hidden' },
+          // 3D WebGL Canvas Layer
+          h('div', {
+            ref: mountRef,
+            className: 'absolute inset-0 z-0'
+          }),
+
+          // Fallback if WebGL unavailable
+          !webglOk ? h('div', {
+            className: 'absolute inset-0 z-0 flex items-center justify-center bg-alabaster-canvas'
+          }, h('img', {
+            src: 'https://lh3.googleusercontent.com/aida/ALJJyrD8AXFnkqlrCUHtwZc14GZHj_il09RIed-6g-ePD3mW3-LeApwnuImFhdhzN9kSSU_yhmOiWafQnEaLGGe4dP5ansrwIDmtVWslT9N9biFuhLJKG4puUy9kBGehZAJBE6OPKxG4tEsC9maPcwbavPcWaIxM64tf4q1DzXsFKZgyHwQgQmmJF0hjZODl8Lw--UHYNOLWDj4k5eq1F-dHJ6dD65q6KthJIPMDgbXgG1WtXMx454TKSYX3RkNKCnB_f5ikamiZoW0',
+            alt: '3D Isometric Model',
+            className: 'max-w-2xl rounded-xl opacity-90'
+          })) : null,
+
+          // 3D Projected Hotspots
+          h('div', { className: 'pointer-events-none absolute inset-0 z-10' },
+            projectedHotspots.map(function (hs) {
+              if (!hs.visible || hs.x < 40 || hs.x > 1380 || hs.y < 60 || hs.y > 760) return null;
+              var isAct = (currentStep === 6) ? true : (hs.idx === currentStep);
+              return h('button', {
+                key: hs.id,
+                type: 'button',
+                onClick: function () { setFreeOrbit(false); setCurrentStep(hs.idx); },
+                style: { left: Math.round(hs.x) + 'px', top: Math.round(hs.y) + 'px', transform: 'translate(-50%, -50%)' },
+                className: 'pointer-events-auto absolute inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-mono text-mono-sm transition-colors duration-state-change ' +
+                  (isAct
+                    ? 'bg-emerald-verified text-light-on-primary border border-emerald-verified shadow-md'
+                    : 'bg-light-surface/90 text-deep-slate border border-sky-telemetry/50 hover:border-sky-telemetry')
+              },
+                h('span', { className: 'w-2 h-2 rounded-full ' + (isAct ? 'bg-light-on-primary' : 'bg-sky-telemetry') }),
+                h('span', null, hs.label)
+              );
+            })
+          ),
+
+          // Top Header Bar
+          h('header', { className: 'relative z-20 flex items-center justify-between gap-gutter-md p-gutter-lg pointer-events-none' },
+            h('div', { className: 'pointer-events-auto frosted-emerald rounded-lg px-gutter-md py-gutter-sm flex items-center gap-gutter-sm' },
+              h('div', { className: 'w-9 h-9 rounded bg-emerald-verified/15 border border-emerald-verified/40 flex items-center justify-center text-emerald-verified' },
+                h('span', { className: 'material-symbols-outlined text-headline-lg', style: { fontVariationSettings: "'FILL' 1" } }, 'verified_user')
+              ),
+              h('div', { className: 'flex flex-col' },
+                h('h1', { className: 'font-headline text-headline-md text-deep-slate leading-tight' }, 'SMART SAFETY MONITORING PPE'),
+                h('p', { className: 'font-mono text-mono-sm text-light-secondary' }, 'Usulan Hak Paten • Politeknik Gajah Tunggal, 2026')
+              )
+            ),
+
+            h('button', {
+              type: 'button',
+              onClick: function () { setFreeOrbit(function (v) { return !v; }); },
+              className: 'pointer-events-auto inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-lg font-mono text-mono-sm transition-colors duration-state-change ' +
+                (freeOrbit
+                  ? 'bg-amber-hold-light text-light-on-tertiary border border-amber-hold-light shadow-md'
+                  : 'frosted-panel text-deep-slate hover:border-sky-telemetry')
+            },
+              h('span', { className: 'material-symbols-outlined text-body-md' }, freeOrbit ? '3d_rotation' : 'videocam'),
+              h('span', null, freeOrbit ? 'Free Orbit Mode: ON (Q&A)' : 'Free Orbit Mode')
+            )
+          ),
+
+          // Right Side Patent Explanation Card
+          h('div', { className: 'relative z-20 flex-1 flex items-center justify-end px-gutter-lg pointer-events-none' },
+            h('article', { className: 'pointer-events-auto frosted-panel rounded-xl p-gutter-lg w-full max-w-sm flex flex-col gap-gutter-md' },
+              h('div', { className: 'flex items-center justify-between gap-gutter-sm' },
+                h('span', { className: 'px-gutter-sm py-gutter-xs rounded-full bg-sky-telemetry/10 border border-sky-telemetry/35 font-mono text-mono-sm text-light-secondary' }, active.badge),
+                h('span', { className: 'font-mono text-mono-sm text-light-on-surface-variant tabular-nums' }, (currentStep + 1) + ' / ' + STEPS.length)
+              ),
+
+              h('div', { className: 'flex flex-col gap-gutter-xs' },
+                h('h2', { className: 'font-headline text-headline-lg text-deep-slate leading-tight' }, active.title),
+                h('p', { className: 'font-mono text-mono-sm text-light-primary' }, active.subtitle)
+              ),
+
+              h('p', { className: 'font-body text-body-md text-light-on-surface-variant' }, active.summary),
+
+              active.bullets ? h('ul', { className: 'flex flex-col gap-gutter-xs' },
+                active.bullets.map(function (b, i) {
+                  return h('li', { key: i, className: 'flex items-start gap-gutter-xs font-body text-body-sm text-deep-slate' },
+                    h('span', { className: 'material-symbols-outlined text-body-md text-emerald-verified shrink-0', style: { fontVariationSettings: "'FILL' 1" } }, 'check_circle'),
+                    h('span', null, b)
+                  );
+                })
+              ) : null,
+
+              active.claims ? h('div', { className: 'flex flex-col gap-gutter-xs' },
+                active.claims.map(function (c, i) {
+                  return h('div', { key: i, className: 'px-gutter-sm py-gutter-xs rounded-sm bg-emerald-verified/10 border border-emerald-verified/30 font-body text-body-sm text-deep-slate' }, c);
+                })
+              ) : null,
+
+              active.showSnapshot ? h('div', { className: 'relative rounded overflow-hidden border border-emerald-verified/50' },
+                h('img', {
+                  src: 'https://lh3.googleusercontent.com/aida/ALJJyrD0yQNX4BSp71dm81L1z4S4p4r4X-n8JNw9t8IKRfWQcI87_ci5LGKOICxp-DF-8uhH_jwwsHgiA1Q5SsRTuFYafSskUuSBsp7U4Upxq0GC4Ow226dRq-ZRtZG116eFkANrOexM6NWKtKltBoMBhavMMZwLYiyDkEzi0t6Hwtq08J4D_RJNvLl88tyOLyX41jBcdlHhfXXfJotBmM7tlTnJ76diSjV0L4cPB7_8UByySnQ9g07ciuqc345Rjg',
+                  alt: 'Audit Snapshot',
+                  className: 'w-full h-28 object-cover object-top'
+                }),
+                h('span', { className: 'absolute bottom-1.5 right-1.5 px-gutter-xs bg-light-surface/95 border border-emerald-verified/40 rounded-sm font-mono text-mono-sm text-light-primary tabular-nums' }, 'captures/APD_2026_12_15_1740.jpg')
+              ) : null,
+
+              h('div', { className: 'grid grid-cols-2 gap-gutter-xs pt-gutter-xs border-t border-sky-telemetry/20' },
+                active.specs.map(function (sp, i) {
+                  return h('div', { key: i, className: 'p-gutter-xs rounded-sm bg-light-surface-dim border border-sky-telemetry/20 flex flex-col' },
+                    h('span', { className: 'font-mono text-mono-sm text-light-on-surface-variant' }, sp.label),
+                    h('span', { className: 'font-mono text-mono-sm text-deep-slate tabular-nums break-all' }, sp.value)
+                  );
+                })
+              )
+            )
+          ),
+
+          // Bottom Navigation Dock
+          h('footer', { className: 'relative z-20 flex items-center justify-center p-gutter-lg pointer-events-none' },
+            h('div', { className: 'pointer-events-auto frosted-panel rounded-full px-gutter-md py-gutter-xs flex items-center gap-gutter-md' },
+              h('button', {
+                type: 'button',
+                disabled: currentStep === 0,
+                onClick: function () { setFreeOrbit(false); setCurrentStep(function (s) { return Math.max(0, s - 1); }); },
+                className: 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-mono text-mono-sm transition-colors duration-state-change ' +
+                  (currentStep === 0 ? 'text-light-outline cursor-not-allowed' : 'text-deep-slate hover:bg-sky-telemetry/10')
+              },
+                h('span', { className: 'material-symbols-outlined text-body-md' }, 'arrow_back'),
+                h('span', null, 'Prev')
+              ),
+
+              h('div', { className: 'flex items-center gap-gutter-xs' },
+                STEPS.map(function (st, idx) {
+                  var isAct = idx === currentStep;
+                  return h('button', {
+                    key: st.id,
+                    type: 'button',
+                    'aria-label': 'Step ' + st.id,
+                    onClick: function () { setFreeOrbit(false); setCurrentStep(idx); },
+                    className: 'h-7 min-w-[28px] px-gutter-xs rounded-full font-mono text-mono-sm tabular-nums transition-colors duration-state-change ' +
+                      (isAct
+                        ? 'bg-light-primary text-light-on-primary'
+                        : 'bg-light-surface-dim text-light-on-surface-variant hover:bg-sky-telemetry/15 hover:text-light-secondary')
+                  }, String(st.id));
+                })
+              ),
+
+              h('button', {
+                type: 'button',
+                disabled: currentStep === STEPS.length - 1,
+                onClick: function () { setFreeOrbit(false); setCurrentStep(function (s) { return Math.min(STEPS.length - 1, s + 1); }); },
+                className: 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-mono text-mono-sm transition-colors duration-state-change ' +
+                  (currentStep === STEPS.length - 1 ? 'text-light-outline cursor-not-allowed' : 'bg-light-secondary text-light-on-secondary hover:bg-sky-telemetry')
+              },
+                h('span', null, 'Next'),
+                h('span', { className: 'material-symbols-outlined text-body-md' }, 'arrow_forward')
+              )
+            )
+          )
+        );
+      }
+
+      var rootEl = document.getElementById('root');
+      if (rootEl && typeof ReactDOM !== 'undefined') {
+        ReactDOM.createRoot(rootEl).render(h(App));
+      }
+    })();
+  </script>
+
+
+</body></html>

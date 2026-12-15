@@ -1,0 +1,5 @@
+Refine the Three.js 3D models to look like a polished industrial CAD showcase instead of basic primitive boxes:
+1. Enable WebGLRenderer `antialias: true`, `toneMapping: THREE.ACESFilmicToneMapping`, and soft `PCFSoftShadowMap`. Add a procedural `RoomEnvironment` (PMREMGenerator) so metallic surfaces on the turnstile and Arduino USB port have realistic reflections.
+2. Smooth Geometry & Bevels: Use `CapsuleGeometry` and `CylinderGeometry` with high radial segments (32+) for the worker's limbs, torso, and rounded hard hat (`SphereGeometry` half-dome + curved visor brim + reflective stripe). Use `ExtrudeGeometry` with `bevelEnabled: true` for the turnstile pillars, floor sensor mat, and PCB boards.
+3. Detailed Hardware & Wiring: Render curved 3D jumper wires using `TubeGeometry` along `CatmullRomCurve3` paths connecting the Arduino Uno (`Pin 3`, `Pin 8`, `Pin 9`, `5V`, `GND`) to the sensor mat and 2-channel relay module.
+4. Smooth Camera Damping: Enable `OrbitControls` `enableDamping = true` (`dampingFactor = 0.05`) and use cubic ease-in-out interpolation when zooming between patent steps 1 to 7. You can hotlink images from the html
